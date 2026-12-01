@@ -37,12 +37,17 @@
   ],
   "about": [
     "Experienced software engineer and researcher with a strong background in building cloud infrastructure, web services, and applications. Particular experience managing large fleets of physical hardware requiring low latency and high availability, and building insights from resulting datasets. Skilled at deploying cloud applications to heterogeneous environments and owning software through its full lifecycle.",
-    "Currently a Staff Software Engineer at Verily in Boston."
+    "Currently a Staff Software Engineer at Everyday Electric."
   ],
   "experience": [
     {
+      "company": "Everyday Electric",
+      "dates": "2026 \u2013 present",
+      "role": "Staff Software Engineer"
+    },
+    {
       "company": "Verily",
-      "dates": "2019 \u2013 present",
+      "dates": "2019 \u2013 2026",
       "role": "Staff Software Engineer",
       "projects": [
         {
