@@ -84,7 +84,7 @@
     </div>
     <div class="job-role"><%= job.role %></div>
     <ul>
-<% job.projects.forEach(function(project) { %>
+<% (job.projects ?? []).forEach(function(project) { %>
 <%   var dateRange = '';
      if (project.start_year) {
        if (!project.end_year) {
@@ -106,7 +106,7 @@
 <% } %>
         </div>
         <ul>
-<% project.items.forEach(function(item) { %>
+<% (project.items ?? []).forEach(function(item) { %>
           <li><%= item %></li>
 <% }); %>
         </ul>
