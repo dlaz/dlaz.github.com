@@ -10,6 +10,6 @@
   },
   "dependencies": {
     "ejs": "^3.1.10",
-    "puppeteer": "^24.15.0"
+    "puppeteer": "^26.0.0"
   }
 }
